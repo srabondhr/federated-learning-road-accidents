@@ -1,0 +1,6 @@
+*.csv
+*.zip
+stage2_out/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
